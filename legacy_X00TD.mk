@@ -10,10 +10,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_o_mr1.mk)
 
 # Inherit some common LegacyOS stuff
-$(call inherit-product, vendor/legacy/config/common_full_phone.mk)
+$(call inherit-product, vendor/legacy/config/common.mk)
+
+# Inherit some common LegacyOS stuff
+$(call inherit-product, vendor/legacy/config/x00td.mk)
 
 # Inherit from X00TD device
-$(call inherit-product, $(LOCAL_PATH)/device.mk)
+$(call inherit-product, device/asus/X00TD/device.mk)
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := legacy_X00TD
